@@ -1,0 +1,31 @@
+#h1a{
+    text-align: center;
+}
+
+#im1{
+    float:left;
+background-color: burlywood;
+height:500px;
+width:45%;
+margin-left:40px;
+
+}
+#pr{
+    float:right;
+    background-color:wheat;
+    height:500px;
+    width:45%;
+    margin-right:50px;
+   padding:5%;
+}
+img{
+    height:500px;
+    width:100%;
+}
+
+#mp{
+    width:80%;
+     height:400px;
+    margin-left:10%;
+      
+}

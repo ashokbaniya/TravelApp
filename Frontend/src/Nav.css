@@ -1,0 +1,37 @@
+
+.topnav {
+    background-color:rgb(48, 92, 48);
+    height:70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+  }
+
+
+  #tp{
+    padding:20px;
+    padding-bottom:60px;
+    color: cyan;
+  }
+  #left{
+    padding-left:15%;
+    font-size:25px;
+    text-decoration:none;
+  }
+  .l{
+    text-decoration: none;
+  }
+  
+  #right{
+    padding-left:15%;
+    font-size:25px;
+    text-decoration:none;
+    color:crimson;
+  }
+  
+  .l:hover {
+    color:darkkhaki;
+  }
+  
+
